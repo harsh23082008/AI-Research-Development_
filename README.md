@@ -61,3 +61,18 @@ This compiles the Java sources, runs the JUnit unit tests, and creates `target/r
 - Use a least privilege DB user and a secret manager or protected environment variables outside local development.
 - Synthetic training is explicitly identified as a simulation; resource usage is not generated automatically by the simulator.
 - Add screenshots and team contribution names before submission; those are project-specific and are not fabricated here.
+
+
+## Demo Login Credentials
+
+Use the following credentials to log in to the locally running ResearchOS application.
+
+**Login URL:** http://localhost:8081/research-platform/
+
+| Field | Value |
+|---|---|
+| Email / ID | admin@researchos.local |
+| Password | Admin@1234 |
+| Role | ADMIN |
+
+**Note:** These credentials are intended for local demonstration and testing only. Do not use them in production.
