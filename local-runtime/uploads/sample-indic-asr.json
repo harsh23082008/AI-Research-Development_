@@ -1,0 +1,9 @@
+{
+  "dataset": "indic_speech_manifest",
+  "sample_rate_hz": 16000,
+  "items": [
+    {"id": "hi_001", "lang": "hi", "duration_sec": 4.2},
+    {"id": "ta_002", "lang": "ta", "duration_sec": 5.1},
+    {"id": "bn_003", "lang": "bn", "duration_sec": 3.8}
+  ]
+}

@@ -1,0 +1,3 @@
+frame_0001 person 0.94
+frame_0002 traffic_light 0.89
+frame_0003 bicycle 0.91

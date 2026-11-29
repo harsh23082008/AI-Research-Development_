@@ -1,0 +1,6 @@
+# Copy to db.properties or set the environment variables below.
+db.url=jdbc:mysql://localhost:3306/ai_research_platform?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=ai_research_app
+db.password=REPLACE_WITH_A_SECRET
+upload.directory=./uploads
+upload.maxBytes=52428800

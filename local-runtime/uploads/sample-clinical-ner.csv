@@ -1,0 +1,4 @@
+note_id,split,entity_count,text
+101,train,4,"Patient prescribed Metformin 500mg daily for type 2 diabetes."
+102,train,3,"Follow-up MRI scheduled for persistent lumbar radiculopathy."
+103,val,5,"Administered Lisinopril 10mg; blood pressure stabilized at 122/78."

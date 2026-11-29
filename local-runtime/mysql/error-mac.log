@@ -1,0 +1,31 @@
+2026-11-29T16:15:48.733228Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-11-29T16:15:48.912735Z 0 [System] [MY-010116] [Server] /usr/local/mysql/bin/mysqld (mysqld 9.7.0) starting as process 21772
+2026-11-29T16:15:48.912746Z 0 [System] [MY-015603] [Server] MySQL Server has access to 8 logical CPUs.
+2026-11-29T16:15:48.912753Z 0 [System] [MY-015603] [Server] MySQL Server has access to 8589934592 bytes of physical memory.
+2026-11-29T16:15:48.921924Z 0 [Warning] [MY-010159] [Server] Setting lower_case_table_names=2 because file system for /Users/harsh/Desktop/PROJECT GUVI/local-runtime/mysql/data-mac/ is case insensitive
+2026-11-29T16:15:48.942126Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-29T16:15:49.142572Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-29T16:15:49.188748Z 1 [ERROR] [MY-014060] [Server] Invalid MySQL server upgrade: Cannot upgrade from 80046 to 90700. Upgrade to next major version is only allowed from the last LTS release, which version 80046 is not.
+2026-11-29T16:15:49.188819Z 0 [ERROR] [MY-010020] [Server] Data Dictionary initialization failed.
+2026-11-29T16:15:49.188832Z 0 [ERROR] [MY-010119] [Server] Aborting
+2026-11-29T16:15:49.213200Z 0 [System] [MY-010910] [Server] /usr/local/mysql/bin/mysqld: Shutdown complete (mysqld 9.7.0)  MySQL Community Server - GPL.
+2026-11-29T16:15:49.213216Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2026-11-29T16:15:58.496644Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+2026-11-29T16:15:58.502441Z 0 [System] [MY-013169] [Server] /usr/local/mysql/bin/mysqld (mysqld 9.7.0) initializing of server in progress as process 21791
+2026-11-29T16:15:58.504661Z 0 [Warning] [MY-010159] [Server] Setting lower_case_table_names=2 because file system for /Users/harsh/Desktop/PROJECT GUVI/local-runtime/mysql/data-mac/ is case insensitive
+2026-11-29T16:15:58.507669Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-29T16:15:58.593952Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-29T16:15:59.009052Z 5 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-11-29T16:15:59.304957Z 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 9.7.0).
+2026-11-29T16:15:59.854974Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.
+2026-11-29T16:16:14.503477Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-11-29T16:16:14.664238Z 0 [System] [MY-010116] [Server] /usr/local/mysql/bin/mysqld (mysqld 9.7.0) starting as process 21807
+2026-11-29T16:16:14.664247Z 0 [System] [MY-015603] [Server] MySQL Server has access to 8 logical CPUs.
+2026-11-29T16:16:14.664254Z 0 [System] [MY-015603] [Server] MySQL Server has access to 8589934592 bytes of physical memory.
+2026-11-29T16:16:14.667279Z 0 [Warning] [MY-010159] [Server] Setting lower_case_table_names=2 because file system for /Users/harsh/Desktop/PROJECT GUVI/local-runtime/mysql/data-mac/ is case insensitive
+2026-11-29T16:16:14.673756Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-29T16:16:14.753182Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-29T16:16:14.963580Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-11-29T16:16:14.963601Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-11-29T16:16:14.964874Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/Users/harsh/Desktop/PROJECT GUVI/local-runtime/mysql' in the path is accessible to all OS users. Consider choosing a different directory.
+2026-11-29T16:16:14.981328Z 0 [System] [MY-010931] [Server] /usr/local/mysql/bin/mysqld: ready for connections. Version: '9.7.0'  socket: '/Users/harsh/Desktop/PROJECT GUVI/local-runtime/mysql/mysql.sock'  port: 3307  MySQL Community Server - GPL.
